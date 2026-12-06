@@ -6,10 +6,6 @@
 
 Play classic games directly from your terminal with a beautiful interactive menu.
 
-<img width="900" src="./docs/banner.png" alt="Terminal Arcade Hub">
-
-<br>
-
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Terminal](https://img.shields.io/badge/Terminal-Game-000000?style=for-the-badge&logo=gnubash)
 ![Retro](https://img.shields.io/badge/Style-Retro-orange?style=for-the-badge)
@@ -128,6 +124,8 @@ Terminal-Arcade-Hub/
 
 # 🚀 Getting Started
 
+Use Python 3.10 or newer with `curses` support. The launcher needs an interactive terminal at least 65 columns wide and 22 rows tall.
+
 Clone the repository
 
 ```bash
@@ -143,7 +141,7 @@ cd arcade-terminal
 Run the launcher
 
 ```bash
-python menu.py
+python3 menu.py
 ```
 
 ---
